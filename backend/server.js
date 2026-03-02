@@ -28,7 +28,7 @@ app.post('/api/generate', async (req, res) => {
     }
 
     const selectedTypes = contentTypes && contentTypes.length > 0 ? contentTypes : [
-      'storyIdeas', 'reelIdeas', 'posterText', 'hooks', 'captions', 'cta', 'seriesIdeas'
+      'storyIdeas', 'reelIdeas', 'posterText', 'hooks', 'cta', 'seriesIdeas'
     ];
 
     const trendContext = trendMode
