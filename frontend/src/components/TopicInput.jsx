@@ -1,4 +1,3 @@
-// TopicInput component - implemented inline in App.jsx
 export default function TopicInput({ value, onChange }) {
   return (
     <textarea

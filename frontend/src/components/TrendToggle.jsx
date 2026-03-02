@@ -1,4 +1,3 @@
-// TrendToggle component - implemented inline in App.jsx
 export default function TrendToggle({ value, onChange }) {
   return (
     <button

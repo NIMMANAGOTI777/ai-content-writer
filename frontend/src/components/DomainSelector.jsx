@@ -1,4 +1,3 @@
-// DomainSelector component - implemented inline in App.jsx
 const DOMAINS = [
   '', 'Health', 'Education', 'Agriculture', 'Automation',
   'Sports', 'Sustainability', 'Transport', 'Safety',

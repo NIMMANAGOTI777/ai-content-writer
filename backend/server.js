@@ -76,7 +76,7 @@ Make the content energetic, platform-appropriate, and tailored to the ${tone || 
         }
       ],
       temperature: 0.9,
-      max_tokens: 2000,
+      max_tokens: Math.min(500 + selectedTypes.length * 400, 4000),
     });
 
     const responseText = completion.choices[0].message.content.trim();

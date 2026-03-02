@@ -1,4 +1,3 @@
-// OutputPanel component - implemented inline in App.jsx
 const SECTION_LABELS = {
   storyIdeas: '📸 Story Ideas',
   reelIdeas: '🎬 Reel Ideas',

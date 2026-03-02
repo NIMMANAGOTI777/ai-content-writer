@@ -1,4 +1,3 @@
-// ToneSelector component - implemented inline in App.jsx
 const TONE_OPTIONS = ['Gen Z', 'Premium', 'Elite', 'Serious', 'Hype', 'Tech', 'Startup', 'Innovation', 'Minimal']
 
 export default function ToneSelector({ value, onChange }) {

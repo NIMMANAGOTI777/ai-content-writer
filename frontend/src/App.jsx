@@ -119,7 +119,7 @@ export default function App() {
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = `content-plan-${topic.slice(0, 20).replace(/\s+/g, '-')}.txt`
+    a.download = `content-plan-${topic.slice(0, 20).replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-+|-+$/g, '')}.txt`
     a.click()
     URL.revokeObjectURL(url)
   }

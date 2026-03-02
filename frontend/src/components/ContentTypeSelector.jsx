@@ -1,4 +1,3 @@
-// ContentTypeSelector component - implemented inline in App.jsx
 const CONTENT_TYPES = [
   { id: 'storyIdeas', label: 'Story Ideas' },
   { id: 'reelIdeas', label: 'Reel Ideas' },
